@@ -7,6 +7,8 @@ public class Artifact {
     String name;
     String parentFolder;
     String url;
+    String module;
+    String format;
     ArrayList<Link> links;
 
     public Artifact(String artifactType, String id, String itemId, String name, String parentFolder, String url){
@@ -16,6 +18,20 @@ public class Artifact {
         this.name = name;
         this.parentFolder = parentFolder;
         this.url = url;
+        this.module = "";
+        this.format = "";
+        this.links = new ArrayList<>();
+    }
+
+    public Artifact(String artifactType, String id, String itemId, String name, String parentFolder, String module , String url, String format){
+        this.artifactType = artifactType;
+        this.id = id;
+        this.itemId = itemId;
+        this.name = name;
+        this.module = module;
+        this.parentFolder = parentFolder;
+        this.url = url;
+        this.format = format;
         this.links = new ArrayList<>();
     }
 
